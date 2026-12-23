@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plexcord Cloud GDPR Policy</title>
+    <title>Plexcord GDPR Policy</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -81,88 +81,147 @@
             background-color: #333;
             color: white;
         }
+
+        h3 {
+            color: #0056b3;
+            margin-top: 25px;
+        }
+
+        ul ul {
+            margin-top: 10px;
+        }
+
+        code {
+            background-color: #f0f0f0;
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
     </style>
 </head>
 
 <body>
     <div class="content">
-        <h1>Plexcord Cloud GDPR Policy</h1>
-        <p class="p-subtitle">Last Updated: 02/03/2025</p>
+        <h1>Plexcord GDPR Policy</h1>
+        <p class="p-subtitle">Last Updated: December 23, 2026</p>
 
-        <section>
+        <nav>
+            <ol>
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#data">Personal data we process</a></li>
+                <li><a href="#legal-basis">Legal basis for processing</a></li>
+                <li><a href="#recipients">Recipients and sharing</a></li>
+                <li><a href="#retention">Data retention</a></li>
+                <li><a href="#rights">Your data protection rights</a></li>
+                <li><a href="#log-files">Log files</a></li>
+                <li><a href="#children">Children's information</a></li>
+                <li><a href="#changes">Changes to this policy</a></li>
+            </ol>
+        </nav>
+
+        <section id="intro">
             <h2 class="title">Introduction</h2>
             <p>
-                This is the scary legal bit that we need to have (by law) to make sure that we are GDPR compliant. Long story short, we swear we won't do anything bad with your data, that we only use it for good and legitimate purposes, and that you can get it changed or removed at any time by contacting us at privacy@plexcord.club.
+                This GDPR policy gives the legal details of how Plexcord processes personal data. It applies to the Plexcord Web browser extension, the Plexcord client modification and our online services (api.plexcord.club, streaks.plexcord.club, badges.plexcord.club). Please read it together with our <a href="https://api.plexcord.club/privacy/">Privacy Policy</a>, which describes in plain language what data we handle.
             </p>
             <p>
-                We are a Data Controller of your information.
+                Plexcord (developed by MutanPlex) is the <b>data controller</b> for the personal data described here. You can contact us about any data protection matter at <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>.
             </p>
+        </section>
+
+        <section id="data">
+            <h2 class="title">Personal data we process</h2>
             <p>
-                Plexcord's legal basis for collecting and using the personal information described in this Privacy Policy depends on the Personal Information we collect and the specific context in which we collect the information:
+                We only process personal data when you use an optional online feature or connect to our servers:
             </p>
             <ul>
-                <li>Plexcord needs to perform a contract with you</li>
-                <li>You have given Plexcord permission to do so</li>
-                <li>Processing your personal information is in Plexcord's legitimate interests</li>
-                <li>Plexcord needs to comply with the law</li>
+                <li><b>Plexcord Cloud account:</b> your Discord user ID and a SHA-256 hash of the secret key given to your browser. We do not store your Discord access token or password.</li>
+                <li><b>Plexcord Cloud sync data:</b> your Plexcord settings, custom CSS (QuickCSS) and plugin data, if you turn on Settings Sync.</li>
+                <li><b>Streaks:</b> your Discord user ID, the Discord user ID of the person you message, both users' time zones, the time of the last activity and the streak count. Message content is never processed.</li>
+                <li><b>Technical data:</b> your IP address, request time, requested address and browser user agent when your browser connects to our servers.</li>
+            </ul>
+            <p>
+                Everything else Plexcord does happens locally in your browser and is not processed by us.
+            </p>
+        </section>
+
+        <section id="legal-basis">
+            <h2 class="title">Legal basis for processing</h2>
+            <ul>
+                <li><b>Consent (Art. 6(1)(a) GDPR):</b> Plexcord Cloud and Streaks are off by default and only process your data after you choose to enable and authorize them. You can withdraw consent at any time by turning the feature off and erasing your data.</li>
+                <li><b>Performance of a contract (Art. 6(1)(b) GDPR):</b> storing and returning your synced data is needed to provide the service you asked for.</li>
+                <li><b>Legitimate interests (Art. 6(1)(f) GDPR):</b> processing IP addresses and request logs to keep our servers secure, prevent abuse and fix errors.</li>
+                <li><b>Legal obligation (Art. 6(1)(c) GDPR):</b> when we must keep or disclose data to comply with the law.</li>
             </ul>
         </section>
 
-        <section>
-            <h2 class="title">Data Retention</h2>
+        <section id="recipients">
+            <h2 class="title">Recipients and sharing</h2>
             <p>
-                Plexcord will retain your personal information only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use your information to the extent necessary to comply with our legal obligations, resolve disputes, and enforce our policies.
-            </p>
-            <p>
-                If you are a resident of the European Economic Area (EEA), you have certain data protection rights. If you wish to be informed about what Personal Information we hold about you and if you want it to be removed from our systems, please contact us.
-            </p>
-            <p>
-                In certain circumstances, you have the following data protection rights:
+                We do not sell your personal data and do not use it for advertising. Your data is only shared with:
             </p>
             <ul>
-                <li>The right to access, update, or delete the information we have on you</li>
-                <li>The right of rectification</li>
-                <li>The right to object</li>
-                <li>The right of restriction</li>
+                <li>our <b>hosting provider</b>, which runs our servers and processes data only on our instructions;</li>
+                <li><b>Discord</b>, when you authorize Plexcord Cloud or Streaks, so Discord can confirm your user ID;</li>
+                <li>authorities, when we are required to by law.</li>
+            </ul>
+            <p>
+                Our servers may be located outside your country. Where personal data is transferred outside the EEA or UK, we rely on the safeguards required by the GDPR.
+            </p>
+        </section>
+
+        <section id="retention">
+            <h2 class="title">Data retention</h2>
+            <ul>
+                <li><b>Plexcord Cloud data</b> is kept until you erase it with the <b>Erase All Data</b> button in Settings &gt; Plexcord Cloud, which deletes it permanently.</li>
+                <li><b>Streaks data</b> is kept while you use the Streaks plugin and is deleted within 30 days after you ask us at <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>.</li>
+                <li><b>Rate-limit data</b> (IP addresses and token hashes) is kept in server memory only, for a few minutes at most.</li>
+                <li><b>Server logs</b> are kept for a short period for security and are then deleted automatically.</li>
+            </ul>
+        </section>
+
+        <section id="rights">
+            <h2 class="title">Your data protection rights</h2>
+            <p>
+                If you live in the European Economic Area (EEA) or the UK, you have the following rights:
+            </p>
+            <ul>
+                <li>The right to access the personal data we hold about you</li>
+                <li>The right to rectification</li>
+                <li>The right to erasure</li>
+                <li>The right to restrict processing</li>
+                <li>The right to object to processing</li>
                 <li>The right to data portability</li>
-                <li>The right to withdraw consent</li>
+                <li>The right to withdraw consent at any time, without affecting processing done before the withdrawal</li>
             </ul>
-        </section>
-
-        <section>
-            <h2 class="title">Log Files</h2>
             <p>
-                Plexcord follows a standard procedure of using log files. These files log visitors when they visit websites. All hosting companies do this and it is part of hosting services' analytics. The information collected by log files includes internet protocol (IP) addresses, browser type, Internet Service Provider (ISP), date and time stamp, referring/exit pages, and possibly the number of clicks. These are not linked to any information that is personally identifiable. The purpose of the information is for analyzing trends, administering the site, tracking users' movement on the website, and gathering demographic information.
+                To use any of these rights, email <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>. We answer within 30 days. You also have the right to lodge a complaint with your local data protection authority.
             </p>
         </section>
 
-        <section>
-            <h2 class="title">Children's Information</h2>
+        <section id="log-files">
+            <h2 class="title">Log files</h2>
             <p>
-                Another part of our priority is adding protection for children while using the internet. We encourage parents and guardians to observe, participate in, and/or monitor and guide their online activity.
-            </p>
-            <p>
-                Plexcord does not knowingly collect any Personal Identifiable Information from children under the age of 13. If you think that your child provided this kind of information on our website, we strongly encourage you to contact us immediately and we will do our best efforts to promptly remove such information from our records.
+                Like most web servers, our servers keep log files when your browser connects to them. These logs contain your IP address, the date and time, the requested address and your browser's user agent. We use them only for security, abuse prevention and troubleshooting. We do not use them for analytics, tracking or advertising, and we do not combine them with other data.
             </p>
         </section>
 
-        <section>
-            <h2 class="title">Online Privacy Policy Only</h2>
+        <section id="children">
+            <h2 class="title">Children's information</h2>
             <p>
-                This Privacy Policy applies only to our online activities and is valid for visitors to our website with regards to the information that they shared and/or collected in Plexcord. This policy is not applicable to any information collected offline or via channels other than this website.
+                Plexcord is meant for people who are allowed to use Discord under Discord's own terms. We do not knowingly collect personal data from children under 13. If you think that your child has given us personal data, please contact us at <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a> and we will delete it promptly.
             </p>
         </section>
 
-        <section>
-            <h2 class="title">Consent</h2>
+        <section id="changes">
+            <h2 class="title">Changes to this policy</h2>
             <p>
-                By using our website, you hereby consent to our Privacy Policy.
+                We will update this policy if the way we process personal data changes, and announce the change in the announcements channel of our Discord server. The date at the top of this page always shows the last update.
             </p>
         </section>
     </div>
 
     <footer>
-        <p>&copy; 2025 Plexcord. All rights reserved.</p>
+        <p>&copy; 2026 Plexcord. All rights reserved.</p>
     </footer>
 </body>
 

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plexcord Cloud Privacy Policy</title>
+    <title>Plexcord Privacy Policy</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -81,73 +81,227 @@
             background-color: #333;
             color: white;
         }
+
+        h3 {
+            color: #0056b3;
+            margin-top: 25px;
+        }
+
+        ul ul {
+            margin-top: 10px;
+        }
+
+        code {
+            background-color: #f0f0f0;
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
     </style>
 </head>
 
 <body>
     <div class="content">
-        <h1>Plexcord Cloud Privacy Policy</h1>
-        <p class="p-subtitle">Last Updated: 02/03/2025</p>
+        <h1>Plexcord Privacy Policy</h1>
+        <p class="p-subtitle">Last Updated: December 23, 2026</p>
 
         <nav>
             <ol>
                 <li><a href="#intro">Introduction</a></li>
-                <li><a href="#information-stored">The information we store</a></li>
-                <li><a href="#usage">How we use your information</a></li>
-                <li><a href="#retention">Data Retention</a></li>
+                <li><a href="#summary">Summary</a></li>
+                <li><a href="#permissions">What Plexcord Web does and which permissions it uses</a></li>
+                <li><a href="#collection">Data collection</a></li>
+                <li><a href="#processing">Data processing and use</a></li>
+                <li><a href="#retention">Data storage and retention</a></li>
+                <li><a href="#sharing">Data sharing</a></li>
+                <li><a href="#limited-use">Chrome Web Store Limited Use</a></li>
+                <li><a href="#rights">Your choices and rights</a></li>
+                <li><a href="#children">Children</a></li>
                 <li><a href="#changes">Changes to this Privacy Policy</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ol>
         </nav>
 
         <section id="intro">
             <h2 class="title">Introduction</h2>
             <p>
-                This privacy policy applies to our cloud services, which you need to explicitly enable. If you don't enable the cloud, Plexcord will not collect any data about you whatsoever. Our website (the one you are currently on) might collect data about you via our hosting provider. You can find out more about this in our GDPR policy linked below.
+                This Privacy Policy explains how the <b>Plexcord Web</b> browser extension ("Plexcord Web", "the extension"), the Plexcord client modification, and the optional online services operated by Plexcord ("Plexcord", "we", "us") collect, process, store and share user data. Plexcord is developed by MutanPlex. The source code is public at <a href="https://github.com/MutanPlex/Plexcord">github.com/MutanPlex/Plexcord</a>.
             </p>
             <p>
-                We take your privacy very seriously! As such, we collect as little information as possible and only use it for the purposes absolutely necessary to provide our services to you.
-            </p>
-            <p>
-                This is a very simple summary for normal people. We also have a proper <a href="https://api.plexcord.club/gdpr/">GDPR policy</a>. You might want to read that as well.
+                This page is a plain-language summary. We also have a <a href="https://api.plexcord.club/gdpr/">GDPR policy</a> with the legal details for users in the EEA and UK.
             </p>
         </section>
 
-        <section id="information-stored">
-            <h2 class="title">The information we store</h2>
-            <p>We only store information you provide to us. This includes:</p>
+        <section id="summary">
+            <h2 class="title">Summary</h2>
             <ul>
-                <li>The sha1 hash of your Discord user id. This is necessary to uniquely identify your data.</li>
-                <li>Your Plexcord settings, stored as JSON plain text. This is necessary to synchronise your settings between multiple clients as part of our Settings Sync feature.</li>
+                <li>Plexcord has <b>no telemetry, analytics or advertising</b>. We do not track you and we do not sell your data.</li>
+                <li>By default, everything Plexcord does happens <b>locally in your browser</b>. Your settings, themes, custom CSS and plugin data stay on your device.</li>
+                <li>We only receive data about you if you <b>choose to turn on</b> an optional online feature: <b>Plexcord Cloud</b> (settings sync) or the <b>Streaks</b> plugin.</li>
+                <li>Some optional plugins connect to <b>third-party services</b> (for example, translation services). They only do so after you enable them, and the data goes directly from your browser to that service.</li>
+                <li>You can delete your synced data at any time with the <b>Erase All Data</b> button, or by emailing us at <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>.</li>
             </ul>
         </section>
 
-        <section id="usage">
-            <h2 class="title">How we use your information</h2>
+        <section id="permissions">
+            <h2 class="title">What Plexcord Web does and which permissions it uses</h2>
             <p>
-                We will only use your data for the aforementioned purposes. We will never share your data with any third parties, unless we are required to do so by law.
+                Plexcord Web adds plugins, themes and custom CSS to the Discord web app (discord.com). To do this it requests:
+            </p>
+            <ul>
+                <li><b>Access to discord.com:</b> to load Plexcord into the Discord web app and add its features.</li>
+                <li><b>Access to raw.githubusercontent.com:</b> so themes that you choose to load from GitHub are served as stylesheets.</li>
+                <li><b>declarativeNetRequestWithHostAccess:</b> to remove Discord's Content-Security-Policy headers on discord.com (so the themes and custom CSS you select can load) and to set the correct content type for stylesheets from raw.githubusercontent.com. These rules only change response headers. They do not read, log or send any page content.</li>
+                <li><b>Keyboard shortcuts (commands):</b> optional shortcuts such as Toggle Mute or Toggle Deafen. The extension only passes the shortcut you pressed to the Discord tab. It does not record keystrokes.</li>
+            </ul>
+            <p>
+                The extension does not request access to any other website, your browsing history, the content of your other tabs, cookies, downloads or location.
+            </p>
+        </section>
+
+        <section id="collection">
+            <h2 class="title">Data collection</h2>
+            <h3>Data that stays on your device</h3>
+            <p>
+                To work, Plexcord processes information inside the Discord web page, such as your Discord user ID, the messages and profiles shown on screen, and your Plexcord settings. This happens <b>only in your browser</b>. Plexcord does not collect or receive this information.
+            </p>
+            <p>
+                The extension saves the following <b>locally</b>, in your browser's storage for discord.com (IndexedDB and localStorage):
+            </p>
+            <ul>
+                <li>Plexcord settings and which plugins are enabled</li>
+                <li>Themes you upload and your custom CSS (QuickCSS)</li>
+                <li>Data that enabled plugins save to work (for example, notes, saved items or plugin preferences)</li>
+                <li>If you link Plexcord Cloud, the secret key that identifies your device to the Cloud service</li>
+            </ul>
+            <h3>Plexcord Cloud (optional, off by default)</h3>
+            <p>
+                Plexcord Cloud keeps your Plexcord setup the same on all your devices. It is off until you open <b>Settings &gt; Plexcord Cloud</b> and link your Discord account. When you link it:
+            </p>
+            <ul>
+                <li>Discord asks you to authorize Plexcord with the <b>identify</b> scope only. Our server uses the one-time Discord access token to read your <b>Discord user ID</b>, then discards the token. We never see your Discord password and we do not store your Discord access token.</li>
+                <li>Our server creates a random secret key, gives it to your browser, and stores only a <b>SHA-256 hash</b> of it.</li>
+                <li>If you turn on <b>Settings Sync</b>, the extension uploads your <b>Plexcord settings</b>, your <b>custom CSS (QuickCSS)</b> and your <b>plugin data</b>. Plugin data can contain anything that your enabled plugins store locally, so only enable sync if you want that data on our server.</li>
+            </ul>
+            <h3>Streaks plugin (optional, off by default)</h3>
+            <p>
+                The Streaks plugin counts daily message streaks with your Discord friends. If you enable it and authorize it with Discord (identify scope), the plugin sends to streaks.plexcord.club:
+            </p>
+            <ul>
+                <li>your <b>Discord user ID</b> (verified through your Discord access token)</li>
+                <li>the <b>Discord user ID of the person you message</b> in a direct message</li>
+                <li>your <b>time zone</b> (for example, Europe/Istanbul), so a "day" matches your local day</li>
+            </ul>
+            <p>
+                The server stores, for each pair of users: both user IDs, the streak count, each user's time zone, the time of each user's last activity and the local date of the last completed day. <b>Message content is never sent or stored.</b>
+            </p>
+            <h3>Technical data received by our servers</h3>
+            <p>
+                When your browser connects to a Plexcord server (api.plexcord.club, streaks.plexcord.club, badges.plexcord.club), the server necessarily receives your <b>IP address</b>, the time of the request, the requested address and your browser's user agent. We use this only to deliver the service, prevent abuse (for example, rate limiting) and fix errors.
+            </p>
+            <p>
+                When Discord loads, Plexcord downloads public badge lists from badges.plexcord.club and badges.vencord.dev. These requests do not include your Discord ID or any other personal data.
+            </p>
+            <h3>Optional third-party plugins</h3>
+            <p>
+                Some plugins only work by connecting to an outside service, for example translation (Google Translate, DeepL, Kagi), ReviewDB, Decor, USRBG, Last.fm, ListenBrainz, file upload hosts or AI services. These plugins are <b>off by default</b>. When you enable one, the data that the feature needs (for example, the text you ask to translate) is sent <b>directly from your browser to that service</b>, not to Plexcord. Each service's own privacy policy applies. Each plugin's description in Plexcord settings names the service it uses.
+            </p>
+        </section>
+
+        <section id="processing">
+            <h2 class="title">Data processing and use</h2>
+            <p>
+                We use the data described above <b>only</b> to provide the features you turned on:
+            </p>
+            <ul>
+                <li>Your Discord user ID and secret hash identify your Cloud account and protect it from others.</li>
+                <li>Synced settings, QuickCSS and plugin data are stored so your other devices can download them.</li>
+                <li>Streaks data is used to calculate and show streak counts to the two users in the pair.</li>
+                <li>IP addresses and request logs are used for security, abuse prevention and troubleshooting.</li>
+            </ul>
+            <p>
+                We do <b>not</b> use your data for advertising, profiling, analytics, credit decisions, or training of AI models, and we do not combine it with data from other sources. Humans do not read your synced data except when needed for security, to comply with the law, or with your permission (for example, to help with a support request).
             </p>
         </section>
 
         <section id="retention">
-            <h2 class="title">Data Retention</h2>
+            <h2 class="title">Data storage and retention</h2>
+            <ul>
+                <li><b>Local data</b> stays in your browser until you delete it, reset Plexcord, clear site data for discord.com, or remove the extension.</li>
+                <li><b>Plexcord Cloud data</b> is stored in a database on our server and kept until you erase it. The <b>Erase All Data</b> button in Settings &gt; Plexcord Cloud permanently deletes your account link and all synced data. Each account can store up to 50 MB.</li>
+                <li><b>Streaks data</b> is kept while you use the Streaks plugin. You can ask us to delete it by emailing <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>, and we will delete it within 30 days.</li>
+                <li><b>Rate-limit data</b> (IP addresses and token hashes) is kept in server memory only, for a few minutes at most.</li>
+                <li><b>Server logs</b> are kept for a short period for security and are then deleted automatically.</li>
+            </ul>
             <p>
-                We will retain your data until it is no longer necessary for the aforementioned purposes.
+                All connections to Plexcord servers use HTTPS. Secrets are stored only as hashes.
             </p>
+        </section>
+
+        <section id="sharing">
+            <h2 class="title">Data sharing</h2>
+            <ul>
+                <li>We <b>do not sell, rent or trade</b> your data.</li>
+                <li>We <b>do not share</b> your data with third parties, except:
+                    <ul>
+                        <li><b>Discord</b>, when you choose to authorize Plexcord Cloud or Streaks (this is how Discord confirms your user ID);</li>
+                        <li>our <b>hosting provider</b>, which runs our servers and processes data only on our behalf;</li>
+                        <li>when required by law, or to protect the safety and security of our users or services.</li>
+                    </ul>
+                </li>
+                <li>When you use an optional third-party plugin, your browser sends data directly to that service as described above. Plexcord does not receive or share that data.</li>
+            </ul>
+        </section>
+
+        <section id="limited-use">
+            <h2 class="title">Chrome Web Store Limited Use</h2>
             <p>
-                You can delete all your data permanently at any time by using the <b>Erase All Data</b> button in the Plexcord Cloud settings section or by emailing us at privacy@plexcord.club.
+                The use of information received from Plexcord Web adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. In particular:
+            </p>
+            <ul>
+                <li>user data is used only to provide or improve the extension's single purpose and the features the user enables;</li>
+                <li>user data is not transferred to third parties except as needed to provide those features, to comply with the law, or as part of a merger or acquisition with notice to users;</li>
+                <li>user data is not used or transferred for personalized advertising;</li>
+                <li>user data is not used or transferred to determine creditworthiness or for lending purposes;</li>
+                <li>humans do not read user data except with the user's consent, for security purposes, or to comply with the law.</li>
+            </ul>
+        </section>
+
+        <section id="rights">
+            <h2 class="title">Your choices and rights</h2>
+            <ul>
+                <li>Use Plexcord without any online features: Cloud and Streaks are off by default.</li>
+                <li>Turn off Settings Sync or unlink Plexcord Cloud at any time.</li>
+                <li>Delete all Cloud data with <b>Erase All Data</b> in Settings &gt; Plexcord Cloud.</li>
+                <li>Disable any plugin to stop it from contacting its service.</li>
+                <li>Remove the extension and clear discord.com site data to delete all local data.</li>
+                <li>Email <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a> to access, correct, export or delete the data we hold about you, or to object to how we use it. We answer within 30 days. If you live in the EEA or UK, see our <a href="https://api.plexcord.club/gdpr/">GDPR policy</a> for your full rights.</li>
+            </ul>
+        </section>
+
+        <section id="children">
+            <h2 class="title">Children</h2>
+            <p>
+                Plexcord is meant for people who are allowed to use Discord under Discord's own terms. We do not knowingly collect data from children under 13. If you believe a child has given us data, contact <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a> and we will delete it.
             </p>
         </section>
 
         <section id="changes">
             <h2 class="title">Changes to this Privacy Policy</h2>
             <p>
-                We will update this Privacy Policy if necessary, for example if we start storing more data as part of a new Service. If we do so, you will be notified via the announcements channel on our Discord Server. The last update date will also always be present at the very top of this Privacy Policy.
+                If we change how we handle data, we will update this policy, change the date at the top, and announce the change in the announcements channel of our Discord server. If a change means we collect new kinds of data, we will ask for your consent in Plexcord before collecting it.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2 class="title">Contact</h2>
+            <p>
+                For any privacy question or request, email <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>. Source code: <a href="https://github.com/MutanPlex/Plexcord">github.com/MutanPlex/Plexcord</a>.
             </p>
         </section>
     </div>
 
     <footer>
-        <p>&copy; 2025 Plexcord. All rights reserved.</p>
+        <p>&copy; 2026 Plexcord. All rights reserved.</p>
     </footer>
 </body>
 
