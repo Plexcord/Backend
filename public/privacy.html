@@ -102,7 +102,7 @@
 <body>
     <div class="content">
         <h1>Plexcord Privacy Policy</h1>
-        <p class="p-subtitle">Last Updated: December 23, 2026</p>
+        <p class="p-subtitle">Last Updated: December 25, 2026</p>
 
         <nav>
             <ol>
@@ -136,7 +136,7 @@
             <ul>
                 <li>Plexcord has <b>no telemetry, analytics or advertising</b>. We do not track you and we do not sell your data.</li>
                 <li>By default, everything Plexcord does happens <b>locally in your browser</b>. Your settings, themes, custom CSS and plugin data stay on your device.</li>
-                <li>We only receive data about you if you <b>choose to turn on</b> an optional online feature: <b>Plexcord Cloud</b> (settings sync) or the <b>Streaks</b> plugin.</li>
+                <li>We only receive data about you if you <b>choose to turn on</b> an optional online feature: <b>Plexcord Cloud</b> (settings sync), the <b>Streaks</b> plugin or the <b>ThemeLibrary</b> plugin. The only exception is the technical data that every web server receives, such as your IP address.</li>
                 <li>Some optional plugins connect to <b>third-party services</b> (for example, translation services). They only do so after you enable them, and the data goes directly from your browser to that service.</li>
                 <li>You can delete your synced data at any time with the <b>Erase All Data</b> button, or by emailing us at <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>.</li>
             </ul>
@@ -172,6 +172,7 @@
                 <li>Themes you upload and your custom CSS (QuickCSS)</li>
                 <li>Data that enabled plugins save to work (for example, notes, saved items or plugin preferences)</li>
                 <li>If you link Plexcord Cloud, the secret key that identifies your device to the Cloud service</li>
+                <li>If you sign in to the Streaks or ThemeLibrary plugin, the access token for that service</li>
             </ul>
             <h3>Plexcord Cloud (optional, off by default)</h3>
             <p>
@@ -182,6 +183,9 @@
                 <li>Our server creates a random secret key, gives it to your browser, and stores only a <b>SHA-256 hash</b> of it.</li>
                 <li>If you turn on <b>Settings Sync</b>, the extension uploads your <b>Plexcord settings</b>, your <b>custom CSS (QuickCSS)</b> and your <b>plugin data</b>. Plugin data can contain anything that your enabled plugins store locally, so only enable sync if you want that data on our server.</li>
             </ul>
+            <p>
+                If you replace the Cloud address in settings with another server, this data goes to that server instead, and its operator's privacy policy applies.
+            </p>
             <h3>Streaks plugin (optional, off by default)</h3>
             <p>
                 The Streaks plugin counts daily message streaks with your Discord friends. If you enable it and authorize it with Discord (identify scope), the plugin sends to streaks.plexcord.club:
@@ -194,16 +198,30 @@
             <p>
                 The server stores, for each pair of users: both user IDs, the streak count, each user's time zone, the time of each user's last activity and the local date of the last completed day. <b>Message content is never sent or stored.</b>
             </p>
+            <h3>ThemeLibrary plugin (optional, off by default)</h3>
+            <p>
+                The ThemeLibrary plugin lets you browse and install themes from themes.plexcord.club. Browsing does not require an account. If you sign in with Discord, for example to like a theme, Discord asks you to authorize the <b>identify</b> and <b>connections</b> scopes. Our server then stores:
+            </p>
+            <ul>
+                <li>your <b>Discord user ID, username, display name and avatar identifier</b></li>
+                <li>your <b>GitHub username</b>, if GitHub is linked to your Discord account. Discord sends us your list of linked accounts, but we keep only the GitHub username and discard the rest</li>
+                <li>the <b>themes you like</b>, and a history of when you liked or unliked them</li>
+                <li>a <b>SHA-256 hash</b> of the access token given to your browser</li>
+                <li>if you submit a theme on the website, the <b>theme and the details you submit</b>, with your Discord user ID, username and GitHub username as its author</li>
+            </ul>
+            <p>
+                We use the Discord access token once to read this information, then discard it.
+            </p>
             <h3>Technical data received by our servers</h3>
             <p>
-                When your browser connects to a Plexcord server (api.plexcord.club, streaks.plexcord.club, badges.plexcord.club), the server necessarily receives your <b>IP address</b>, the time of the request, the requested address and your browser's user agent. We use this only to deliver the service, prevent abuse (for example, rate limiting) and fix errors.
+                When your browser connects to a Plexcord server (plexcord.club, api.plexcord.club, streaks.plexcord.club, themes.plexcord.club, badges.plexcord.club), the server necessarily receives your <b>IP address</b>, the time of the request, the requested address and your browser's user agent. We use this only to deliver the service, prevent abuse (for example, rate limiting) and fix errors.
             </p>
             <p>
-                When Discord loads, Plexcord downloads public badge lists from badges.plexcord.club and badges.vencord.dev. These requests do not include your Discord ID or any other personal data.
+                When Discord loads, Plexcord downloads public badge lists from badges.plexcord.club and badges.vencord.dev. The changelog in Plexcord settings can load the list of recent changes from api.github.com. These requests do not include your Discord ID, but as with any web request, the server that answers sees your IP address.
             </p>
             <h3>Optional third-party plugins</h3>
             <p>
-                Some plugins only work by connecting to an outside service, for example translation (Google Translate, DeepL, Kagi), ReviewDB, Decor, USRBG, Last.fm, ListenBrainz, file upload hosts or AI services. These plugins are <b>off by default</b>. When you enable one, the data that the feature needs (for example, the text you ask to translate) is sent <b>directly from your browser to that service</b>, not to Plexcord. Each service's own privacy policy applies. Each plugin's description in Plexcord settings names the service it uses.
+                Some plugins only work by connecting to an outside service, for example translation (Google Translate, DeepL, Kagi), ReviewDB, Decor, USRBG, Timezones, Last.fm, ListenBrainz, file upload hosts or AI services. These plugins are <b>off by default</b>. When you enable one, the data that the feature needs (for example, the text you ask to translate) is sent <b>directly from your browser to that service</b>, not to Plexcord. Each service's own privacy policy applies.
             </p>
         </section>
 
@@ -216,6 +234,7 @@
                 <li>Your Discord user ID and secret hash identify your Cloud account and protect it from others.</li>
                 <li>Synced settings, QuickCSS and plugin data are stored so your other devices can download them.</li>
                 <li>Streaks data is used to calculate and show streak counts to the two users in the pair.</li>
+                <li>ThemeLibrary data is used to sign you in, save and count your likes, review submitted themes and credit theme authors. Our administrators can see likes and submissions in order to run the library.</li>
                 <li>IP addresses and request logs are used for security, abuse prevention and troubleshooting.</li>
             </ul>
             <p>
@@ -229,11 +248,12 @@
                 <li><b>Local data</b> stays in your browser until you delete it, reset Plexcord, clear site data for discord.com, or remove the extension.</li>
                 <li><b>Plexcord Cloud data</b> is stored in a database on our server and kept until you erase it. The <b>Erase All Data</b> button in Settings &gt; Plexcord Cloud permanently deletes your account link and all synced data. Each account can store up to 50 MB.</li>
                 <li><b>Streaks data</b> is kept while you use the Streaks plugin. You can ask us to delete it by emailing <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>, and we will delete it within 30 days.</li>
+                <li><b>ThemeLibrary data</b> is kept until you ask us to delete it. Signing out in the plugin deletes your access tokens. To delete your profile, likes, like history or submitted themes, email <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>, and we will delete them within 30 days.</li>
                 <li><b>Rate-limit data</b> (IP addresses and token hashes) is kept in server memory only, for a few minutes at most.</li>
                 <li><b>Server logs</b> are kept for a short period for security and are then deleted automatically.</li>
             </ul>
             <p>
-                All connections to Plexcord servers use HTTPS. Secrets are stored only as hashes.
+                All connections to Plexcord servers use HTTPS. Cloud secret keys and ThemeLibrary access tokens are stored on our servers only as hashes.
             </p>
         </section>
 
@@ -243,7 +263,9 @@
                 <li>We <b>do not sell, rent or trade</b> your data.</li>
                 <li>We <b>do not share</b> your data with third parties, except:
                     <ul>
-                        <li><b>Discord</b>, when you choose to authorize Plexcord Cloud or Streaks (this is how Discord confirms your user ID);</li>
+                        <li><b>Discord</b>, when you choose to authorize Plexcord Cloud, Streaks or ThemeLibrary (this is how Discord confirms who you are);</li>
+                        <li><b>the other person in a streak</b>, who can see the streak you share with them;</li>
+                        <li><b>the public</b>, if you submit a theme: the approved theme and its author details are shown on themes.plexcord.club;</li>
                         <li>our <b>hosting provider</b>, which runs our servers and processes data only on our behalf;</li>
                         <li>when required by law, or to protect the safety and security of our users or services.</li>
                     </ul>
@@ -269,7 +291,7 @@
         <section id="rights">
             <h2 class="title">Your choices and rights</h2>
             <ul>
-                <li>Use Plexcord without any online features: Cloud and Streaks are off by default.</li>
+                <li>Use Plexcord without any online features: Cloud, Streaks and ThemeLibrary are off by default.</li>
                 <li>Turn off Settings Sync or unlink Plexcord Cloud at any time.</li>
                 <li>Delete all Cloud data with <b>Erase All Data</b> in Settings &gt; Plexcord Cloud.</li>
                 <li>Disable any plugin to stop it from contacting its service.</li>

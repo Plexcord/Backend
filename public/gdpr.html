@@ -102,7 +102,7 @@
 <body>
     <div class="content">
         <h1>Plexcord GDPR Policy</h1>
-        <p class="p-subtitle">Last Updated: December 23, 2026</p>
+        <p class="p-subtitle">Last Updated: December 25, 2026</p>
 
         <nav>
             <ol>
@@ -121,7 +121,7 @@
         <section id="intro">
             <h2 class="title">Introduction</h2>
             <p>
-                This GDPR policy gives the legal details of how Plexcord processes personal data. It applies to the Plexcord Web browser extension, the Plexcord client modification and our online services (api.plexcord.club, streaks.plexcord.club, badges.plexcord.club). Please read it together with our <a href="https://api.plexcord.club/privacy/">Privacy Policy</a>, which describes in plain language what data we handle.
+                This GDPR policy gives the legal details of how Plexcord processes personal data. It applies to the Plexcord Web browser extension, the Plexcord client modification and our online services (plexcord.club, api.plexcord.club, streaks.plexcord.club, themes.plexcord.club, badges.plexcord.club). Please read it together with our <a href="https://api.plexcord.club/privacy/">Privacy Policy</a>, which describes in plain language what data we handle.
             </p>
             <p>
                 Plexcord (developed by MutanPlex) is the <b>data controller</b> for the personal data described here. You can contact us about any data protection matter at <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>.
@@ -137,6 +137,7 @@
                 <li><b>Plexcord Cloud account:</b> your Discord user ID and a SHA-256 hash of the secret key given to your browser. We do not store your Discord access token or password.</li>
                 <li><b>Plexcord Cloud sync data:</b> your Plexcord settings, custom CSS (QuickCSS) and plugin data, if you turn on Settings Sync.</li>
                 <li><b>Streaks:</b> your Discord user ID, the Discord user ID of the person you message, both users' time zones, the time of the last activity and the streak count. Message content is never processed.</li>
+                <li><b>ThemeLibrary:</b> if you sign in, your Discord user ID, username, display name and avatar identifier, your GitHub username if it is linked to Discord, the themes you like and your like history, a SHA-256 hash of your access token, and any themes you submit.</li>
                 <li><b>Technical data:</b> your IP address, request time, requested address and browser user agent when your browser connects to our servers.</li>
             </ul>
             <p>
@@ -147,7 +148,7 @@
         <section id="legal-basis">
             <h2 class="title">Legal basis for processing</h2>
             <ul>
-                <li><b>Consent (Art. 6(1)(a) GDPR):</b> Plexcord Cloud and Streaks are off by default and only process your data after you choose to enable and authorize them. You can withdraw consent at any time by turning the feature off and erasing your data.</li>
+                <li><b>Consent (Art. 6(1)(a) GDPR):</b> Plexcord Cloud, Streaks and ThemeLibrary are off by default and only process your data after you choose to enable and authorize them. You can withdraw consent at any time by turning the feature off and erasing your data, or asking us to erase it.</li>
                 <li><b>Performance of a contract (Art. 6(1)(b) GDPR):</b> storing and returning your synced data is needed to provide the service you asked for.</li>
                 <li><b>Legitimate interests (Art. 6(1)(f) GDPR):</b> processing IP addresses and request logs to keep our servers secure, prevent abuse and fix errors.</li>
                 <li><b>Legal obligation (Art. 6(1)(c) GDPR):</b> when we must keep or disclose data to comply with the law.</li>
@@ -161,7 +162,9 @@
             </p>
             <ul>
                 <li>our <b>hosting provider</b>, which runs our servers and processes data only on our instructions;</li>
-                <li><b>Discord</b>, when you authorize Plexcord Cloud or Streaks, so Discord can confirm your user ID;</li>
+                <li><b>Discord</b>, when you authorize Plexcord Cloud, Streaks or ThemeLibrary, so Discord can confirm who you are;</li>
+                <li><b>the other person in a streak</b>, who can see the streak you share with them;</li>
+                <li><b>the public</b>, if you submit a theme: the approved theme and its author details are shown on themes.plexcord.club;</li>
                 <li>authorities, when we are required to by law.</li>
             </ul>
             <p>
@@ -174,6 +177,7 @@
             <ul>
                 <li><b>Plexcord Cloud data</b> is kept until you erase it with the <b>Erase All Data</b> button in Settings &gt; Plexcord Cloud, which deletes it permanently.</li>
                 <li><b>Streaks data</b> is kept while you use the Streaks plugin and is deleted within 30 days after you ask us at <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>.</li>
+                <li><b>ThemeLibrary data</b> is kept until you ask us to delete it, and is deleted within 30 days after you email <a href="mailto:privacy@plexcord.club">privacy@plexcord.club</a>. Signing out in the plugin deletes your access tokens.</li>
                 <li><b>Rate-limit data</b> (IP addresses and token hashes) is kept in server memory only, for a few minutes at most.</li>
                 <li><b>Server logs</b> are kept for a short period for security and are then deleted automatically.</li>
             </ul>
